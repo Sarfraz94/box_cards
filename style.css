@@ -1,0 +1,61 @@
+
+.main{
+    text-align: center;
+    
+}
+.main>h1{
+    font-size: 60px;
+    color: rgb(238, 240, 236);
+    background: linear-gradient(rgb(255,165,0),rgb(255,192,203));
+    border-radius: 20px;
+    
+}
+.mainarea>h1{
+    color: blue;
+    text-shadow: 2px 3px 5px green;
+}
+.card{
+    border: 2px solid black;
+    width: 250px;
+    height: 350px;
+    border-radius: 40px;
+    display: inline-block;
+    margin: 7px;
+    vertical-align: top;
+   
+
+
+
+}
+.card>img{
+    width: 170px;
+    border-radius: 50%;
+}
+
+.card:hover{
+    box-shadow: 2px 2px 2px grey;
+}
+
+.mainarea{
+    text-align: center;
+}
+.campus{
+    width: 250px;
+    height: 350px;
+    border: 2px solid black;
+    border-radius: 40px;
+    display: inline-block;
+    padding: 10px;
+    margin-right: 10px;
+    vertical-align: top;
+    
+    
+}
+.campus>iframe{
+    width: 200px;
+    height: 230px;
+    
+}
+.campus:hover{
+    box-shadow: 3px 3px 3px gray;
+}
